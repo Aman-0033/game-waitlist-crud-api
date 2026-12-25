@@ -1108,3 +1108,169 @@ Do not change the existing UI design, API contracts, tests or application functi
 
 The final outcome must be a working public GitHub repository and a genuinely accessible live application.
 ```
+
+---
+
+## Prompt 7
+
+- **Phase**: Final Production Deployment — Vercel + Render
+- **Purpose**: Prepare minimal `vercel.json` for Vite SPA routing, connect and deploy the React + Vite frontend on Vercel from `Aman-0033/game-waitlist-crud-api` (`main`), guide or execute Render deployment for the Express backend (`game-waitlist-api`), wire `VITE_API_BASE_URL` and `CORS_ORIGIN`, verify the live app once both services are running, and report exact real URLs without inventing placeholders.
+
+```text
+# FINAL PRODUCTION DEPLOYMENT — VERCEL + RENDER
+
+Act as a Senior DevOps Engineer and Full-Stack Deployment Specialist.
+
+My Game Waitlist CRUD API project is complete and pushed to this public GitHub repository:
+
+https://github.com/Aman-0033/game-waitlist-crud-api
+
+I want to deploy the project using:
+
+- **Vercel:** React + Vite frontend.
+- **Render:** Node.js + Express REST API backend.
+
+My objective is to obtain two working public URLs:
+1. GitHub repository URL.
+2. Vercel live demo URL.
+
+## STEP 1 — INSPECT THE PROJECT
+
+Inspect the existing repository and verify:
+
+- React + Vite frontend.
+- Node.js + Express backend.
+- Existing API endpoint configuration.
+- Environment variable handling.
+- CORS configuration.
+- Existing production build settings.
+
+Preserve the Luxury Gaming Command Center design and all existing application functionality.
+
+Do not rewrite the backend or frontend unnecessarily.
+
+## STEP 2 — PREPARE VERCEL FRONTEND
+
+Configure the project for Vercel deployment.
+
+Use these settings:
+
+- Framework: Vite
+- Root Directory: .
+- Install Command: npm install
+- Build Command: npm run build
+- Output Directory: dist
+
+Create a suitable vercel.json only if needed for SPA routing and page-refresh support.
+
+Do not unnecessarily modify existing Vite configuration.
+
+Configure this frontend environment variable:
+
+VITE_API_BASE_URL=https://YOUR-RENDER-BACKEND-URL.onrender.com/api
+
+The value must point to the actual deployed Express backend.
+
+Remember that Vite environment variables are embedded during the production build. Redeploy after changing them.
+
+## STEP 3 — PREPARE RENDER BACKEND
+
+Deploy the existing Express backend as a Render Web Service.
+
+Configuration:
+
+- Service Name: game-waitlist-api
+- Runtime: Node
+- Branch: main
+- Build Command: npm install
+- Start Command: npm start
+- Health Check Path: /api/waitlist
+
+Environment variables:
+
+NODE_ENV=production
+SEED_DEMO_DATA=true
+
+Do not manually configure PORT. Render provides it automatically.
+
+Verify that Express listens on process.env.PORT and binds to 0.0.0.0.
+
+Keep the existing in-memory repository. Clearly document that records reset when the backend restarts.
+
+## STEP 4 — CONFIGURE CORS
+
+After obtaining the actual Vercel frontend URL, configure the Render backend:
+
+CORS_ORIGIN=https://YOUR-ACTUAL-PROJECT.vercel.app
+
+Use the exact deployed production frontend origin.
+
+Preserve the existing localhost development configuration where appropriate.
+
+Redeploy the backend after updating CORS.
+
+## STEP 5 — DEPLOYMENT EXECUTION
+
+Connect the existing GitHub repository to Vercel.
+
+Repository:
+Aman-0033/game-waitlist-crud-api
+
+Branch:
+main
+
+Deploy the frontend.
+
+Deploy the backend on Render if it has not already been deployed.
+
+Do not create duplicate GitHub repositories or overwrite existing files.
+
+If you cannot access my authenticated Vercel or Render account, provide the exact dashboard steps and configuration I need to complete manually.
+
+Never invent deployment URLs or claim that deployment succeeded without verification.
+
+## STEP 6 — LIVE APPLICATION TESTING
+
+After both services are deployed, verify:
+
+1. Vercel frontend opens successfully.
+2. Dashboard loads correctly.
+3. Express API connection works.
+4. Waitlist entries load.
+5. Create entry works.
+6. Edit entry works.
+7. Delete entry works.
+8. Search works.
+9. Loading and empty states work.
+10. CORS is configured correctly.
+11. Browser console has no unexpected errors.
+12. Mobile responsiveness works.
+
+Test the actual deployed application, not just the local development server.
+
+## STEP 7 — FINAL OUTPUT
+
+Provide these exact results:
+
+**GitHub Repository URL:**
+https://github.com/Aman-0033/game-waitlist-crud-api
+
+**Vercel Live Demo URL:**
+[Actual deployed URL]
+
+**Render Backend API URL:**
+[Actual deployed URL]
+
+**Deployment Status:**
+PASS / NEEDS ATTENTION / NOT DEPLOYED
+
+Also report any remaining deployment issues.
+
+IMPORTANT:
+
+Preserve the existing 53 automated tests, zero-warning ESLint configuration, monochromatic design system, accessibility and all CRUD functionality.
+
+Do not introduce new dependencies or unnecessary architectural changes.
+
+The final goal is a genuinely working public application hosted on Vercel with its Express backend connected through Render.
+```
