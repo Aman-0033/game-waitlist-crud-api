@@ -1,0 +1,46 @@
+{
+  "name": "game-waitlist-crud-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game Waitlist CRUD API with Route Parameters and accessible React dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node --watch server/server.js",
+    "start": "node server/server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --max-warnings=0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:api": "vitest run --project api",
+    "test:unit": "vitest run --project unit",
+    "test:frontend": "vitest run --project frontend"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.0",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "sanitize-html": "^2.17.2",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "axe-core": "^4.11.3",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "jsdom": "^29.0.2",
+    "supertest": "^7.2.2",
+    "vite": "^8.0.8",
+    "vitest": "^5.1.2"
+  }
+}

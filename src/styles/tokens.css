@@ -1,0 +1,166 @@
+/*
+ * Centralized Monochromatic Corporate Design Tokens
+ * Visual Identity: "Luxury Gaming Command Center"
+ * Obsidian command rail + ceramic studio workspace, 8px spacing system,
+ * CSS 3D elevation depth, and semantic danger token reserved for errors/validation.
+ */
+:root {
+  /* Light Studio Surfaces */
+  --color-canvas: #f2f2f4;
+  --color-canvas-dot: rgba(11, 11, 14, 0.085);
+  --color-canvas-glow: rgba(11, 11, 14, 0.055);
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8f8fa;
+  --color-surface-muted: #ededf0;
+  --color-surface-hover: #f4f4f6;
+  --color-surface-depth: #e9e9ed;
+  --color-surface-glass: rgba(248, 248, 250, 0.82);
+
+  /* Obsidian Command Surfaces */
+  --color-obsidian: #0b0b0d;
+  --color-obsidian-elevated: #141418;
+  --color-obsidian-surface: #1b1b20;
+  --color-obsidian-hover: #24242a;
+  --color-obsidian-border: rgba(255, 255, 255, 0.1);
+  --color-obsidian-border-strong: rgba(255, 255, 255, 0.18);
+  --color-obsidian-grid: rgba(255, 255, 255, 0.045);
+  --color-obsidian-sheen: rgba(255, 255, 255, 0.09);
+  --color-obsidian-active: rgba(255, 255, 255, 0.11);
+  --color-obsidian-soft-glow: rgba(255, 255, 255, 0.06);
+
+  /* Legacy alias for existing primary surface references */
+  --color-surface-charcoal: #111114;
+  --color-surface-charcoal-hover: #25252b;
+  --color-surface-charcoal-active: #09090b;
+  --color-overlay: rgba(9, 9, 11, 0.62);
+
+  /* Typography colors — light surfaces (WCAG AA+/AAA) */
+  --color-text-primary: #0f0f12;
+  --color-text-secondary: #3f3f46;
+  --color-text-tertiary: #52525b;
+
+  /* Typography colors — obsidian surfaces (WCAG AA+/AAA) */
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-secondary: #d4d4d8;
+  --color-text-inverse-muted: #a1a1aa;
+
+  /* Borders */
+  --color-border: #dfdfea;
+  --color-border-neutral: #e1e1e5;
+  --color-border-subtle: #ebebef;
+  --color-border-strong: #c4c4cc;
+  --color-border-charcoal: #2a2a31;
+  --color-specular-top: rgba(255, 255, 255, 0.92);
+
+  /* Semantic Danger (validation, alerts, destructive actions only) */
+  --color-danger: #b42318;
+  --color-danger-hover: #912018;
+  --color-danger-surface: #fef3f2;
+  --color-danger-border: #f5c2bf;
+  --color-danger-ring: rgba(180, 35, 24, 0.16);
+  --color-danger-on-dark: #fda29b;
+
+  /* Focus rings */
+  --color-focus-ring: #0f0f12;
+  --color-focus-ring-inverse: #ffffff;
+
+  /* Skeleton shimmer */
+  --color-skeleton-base: #eaeaee;
+  --color-skeleton-highlight: #f7f7f9;
+
+  /* Platform distribution bars (pure monochrome ramp) */
+  --color-bar-track: #ececf0;
+  --color-bar-fill: #141418;
+  --color-bar-fill-2: #34343c;
+  --color-bar-fill-3: #52525b;
+  --color-bar-fill-4: #71717a;
+  --color-bar-fill-5: #8e8e98;
+
+  /* Typography families */
+  --font-display: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', monospace;
+
+  /* Type scale */
+  --text-2xs: 0.6875rem;  /* 11px */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-md: 1rem;        /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.5rem;      /* 24px */
+  --text-2xl: 1.875rem;   /* 30px */
+  --text-stat: 1.75rem;   /* 28px */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.015em;
+  --tracking-wide: 0.06em;
+  --tracking-widest: 0.1em;
+
+  /* 8px-based spacing system */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+
+  /* Architectural corner radii (refined, not overly rounded) */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-pill: 9999px;
+
+  /* Dimensional elevation & ambient shadows */
+  --shadow-xs: 0 1px 2px rgba(9, 9, 11, 0.05);
+  --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.04), 0 6px 18px -4px rgba(9, 9, 11, 0.07);
+  --shadow-md: 0 2px 6px rgba(9, 9, 11, 0.05), 0 14px 32px -8px rgba(9, 9, 11, 0.1);
+  --shadow-card-3d:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 1px 2px rgba(9, 9, 11, 0.06),
+    0 10px 24px -10px rgba(9, 9, 11, 0.1);
+  --shadow-card-3d-hover:
+    0 1px 0 rgba(255, 255, 255, 1) inset,
+    0 2px 4px rgba(9, 9, 11, 0.06),
+    0 20px 36px -12px rgba(9, 9, 11, 0.16);
+  --shadow-hero:
+    0 1px 0 rgba(255, 255, 255, 0.12) inset,
+    0 20px 44px -18px rgba(9, 9, 11, 0.42);
+  --shadow-lg: 0 12px 32px rgba(9, 9, 11, 0.18), 0 32px 72px rgba(9, 9, 11, 0.2);
+  --shadow-drawer: -16px 0 48px rgba(9, 9, 11, 0.26);
+  --shadow-button-primary:
+    0 1px 2px rgba(9, 9, 11, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --shadow-button-platinum:
+    0 1px 2px rgba(0, 0, 0, 0.35),
+    0 8px 20px -6px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 380ms;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --header-height: 64px;
+  --container-max: 1280px;
+  --z-header: 20;
+  --z-sidebar: 30;
+  --z-toast: 45;
+  --z-overlay: 50;
+  --z-dialog: 60;
+}
